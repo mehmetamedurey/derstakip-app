@@ -1,0 +1,29 @@
+# Yerel ayarlar ve kimlik bilgileri
+.env
+.env.*
+.idea/
+.vscode/
+.gradle/
+local.properties
+google-services.json
+*service-account*.json
+*service_account*.json
+*firebase-adminsdk*.json
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Uygulama çıktıları ve yerel veri kopyaları
+build/
+*.apk
+*.aab
+*.db
+*.sqlite*
+*.log
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+Desktop.ini
