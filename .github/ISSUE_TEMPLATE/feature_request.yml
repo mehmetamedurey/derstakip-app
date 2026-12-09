@@ -1,0 +1,21 @@
+name: Öneri
+description: Bir özellik önerin veya belgelerde iyileştirme isteyin.
+title: "[Öneri] "
+body:
+  - type: markdown
+    attributes:
+      value: "Bu öneri herkese açıktır. Örnek verirken kişisel bilgi, öğrenci kaydı, parola veya erişim anahtarı paylaşmayın."
+  - type: textarea
+    id: need
+    attributes:
+      label: Neye ihtiyaç duyuyorsunuz?
+      description: "Belge düzeltmesi için dosya adını ve ilgili bölümü belirtin."
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Öneriniz size nasıl yardımcı olur?
+      description: "İstediğiniz değişikliği bir örnekle anlatabilirsiniz."
+    validations:
+      required: true

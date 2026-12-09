@@ -1,0 +1,30 @@
+name: Hata bildirimi
+description: Karşılaştığınız bir sorunu ve nasıl tekrarlandığını anlatın.
+title: "[Hata] "
+body:
+  - type: markdown
+    attributes:
+      value: "Bu bildirim herkese açıktır. Kişisel bilgi, öğrenci kaydı, parola veya erişim anahtarı paylaşmayın."
+  - type: textarea
+    id: steps
+    attributes:
+      label: Soruna hangi adımlarla ulaştınız?
+      description: "Örneğin hangi ekranı açtığınızı ve ardından ne yaptığınızı sırayla yazın."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Ne olmasını bekliyordunuz?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Gerçekte ne oldu?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Uygulama ve Android sürümü (biliyorsanız)
